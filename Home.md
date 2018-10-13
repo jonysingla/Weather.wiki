@@ -1,4 +1,3 @@
-**Introduction**
 Show 5 day weather forecast for a location of your choice . You can enter your location code and then see the temperature date wise with minimum temperature and max temperature . We are using  OpenWeatherMap  URL to show the data.
 
 **Requirements:**

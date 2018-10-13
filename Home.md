@@ -8,9 +8,9 @@ Show 5 day weather forecast for a location of your choice . You can enter your l
 
 **Setup**
 
-* 1. Clone the repository or download the repository
-* 1. Open the Xcode Workspace
-* 1. Build & Run!
+* Clone the repository or download the repository
+* Open the Xcode Workspace
+* Build & Run!
 
 **Design Pattern**
 
